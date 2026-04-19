@@ -1,0 +1,16 @@
+/include/crypt/sha1.c
+/include/crypt/sha256.c
+/include/crypt/sha1.h
+/include/crypt/sha256.h
+/include/crypt/md5.c
+/include/crypt/md5.h
+/include/crypt/xor_6320.h
+/include/crypt/crc32.h
+/include/crypt/crc32.c
+/include/crypt/xor_6320.c
+TMP/
+dist/
+build/
+nbproject/
+info.txt
+.dep.inc
