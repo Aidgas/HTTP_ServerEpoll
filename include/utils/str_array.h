@@ -37,7 +37,7 @@ void      sa_DebugPrint(StrArray *sa);
 bool      sa_Exists(StrArray *sa, const char *find);
 bool      sa_ExistsICase(StrArray *sa, const char *find);
 bool      sa_Includes(StrArray *sa, const char *find);
-bool      sa_IncludesCase(StrArray *sa, const char *find);
+bool      sa_IncludesICase(StrArray *sa, const char *find);
 bool      sa_TrimAll(StrArray *sa);
 
 #ifdef __cplusplus

@@ -195,7 +195,10 @@ static void __pageUploader(HttpServerEpoll *hs, int socket, HttpParser *httpPars
 //------------------------------------------------------------------------------
 int main(int argc, char** argv)
 {
-    char *text = "Test text check work base64 +/8 88 8 454549758690808*&%%^$%$&$";
+    /*
+     * Test base64
+     * 
+     * char *text = "Test text check work base64 +/8 88 8 454549758690808*&%%^$%$&$";
     printf("      text: '%s' (%ld)\n", text, strlen(text));
     
     size_t output_length = 0;
@@ -214,7 +217,7 @@ int main(int argc, char** argv)
     free(new);
     free(res_1);
     free(res_2);
-    return 0;
+    return 0;*/
     
     __init(argv);
     

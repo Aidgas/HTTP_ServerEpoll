@@ -188,7 +188,7 @@ bool sa_Includes(StrArray *sa, const char *find)
     return false;
 }
 
-bool sa_IncludesCase(StrArray *sa, const char *find)
+bool sa_IncludesICase(StrArray *sa, const char *find)
 {
     if (sa == NULL) { 
         return false;
